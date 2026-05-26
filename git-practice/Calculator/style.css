@@ -1,0 +1,35 @@
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.container{
+    width: 800px;
+    background-color: cornsilk;
+    border-radius: 25px;
+}
+#display{
+    width: 98%;
+    height: 35px;
+    font-size: 25px;
+}
+.head{
+    text-align: center;
+    color: olive;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+}
+button{
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 18px;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: lightgray;
+    cursor: pointer;
+    transform: scale(1.05);
+}
